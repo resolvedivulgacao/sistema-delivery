@@ -1,0 +1,113 @@
+/* Configurações Gerais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdfae6; /* Fundo creme do cardápio */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    padding-bottom: 80px; /* Espaço para o rodapé fixo */
+}
+
+/* Cabeçalho */
+header {
+    background-color: #e62117; /* Vermelho vibrante do topo */
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    border-bottom: 5px solid #ffcc00; /* Detalhe amarelo */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+
+/* Seções do Menu */
+main {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+section {
+    background: white;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #004d40; /* Verde escuro para títulos das seções */
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+}
+
+h3 {
+    margin-top: 20px;
+    color: #e62117;
+    font-size: 1.1rem;
+}
+
+/* Itens e Botões */
+main p {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    border-bottom: 1px dashed #ddd;
+    padding: 8px 0;
+    margin: 0;
+}
+
+button {
+    background-color: #4caf50; /* Verde para ação de compra */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 5px;
+    transition: background 0.3s;
+    min-width: 60px;
+}
+
+button:hover {
+    background-color: #388e3c;
+}
+
+/* Destaques de Preço */
+strong {
+    color: #d81b60; /* Rosa/Pink dos destaques de preço */
+}
+
+/* Rodapé Fixo */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: white;
+    border-top: 3px solid #e62117;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+footer p {
+    border: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+footer button {
+    background-color: #e62117;
+    padding: 12px 25px;
+    font-size: 1rem;
+}
+
